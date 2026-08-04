@@ -18,5 +18,5 @@ This will clone the template and add `js-docs` in `docs` directory.
 
 Before using `js-docs`, ensure that you have the following dependencies set up:
 
-- **Node.js** (version 14 or later recommended)
+- **Node.js** (version 18 or later)
 - **npm** (comes bundled with Node.js)

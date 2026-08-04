@@ -10,4 +10,4 @@ slug: /getting-started
 
 It uses [jsdoc](https://jsdoc.app/) and [jsdoc-to-mdx](https://naver.github.io/jsdoc-to-mdx/).
 
-> View [API Reference](https://pr4j3sh.github.io/js-docs/docs/api/someFn).
+> View [API Reference](api/someFn).
